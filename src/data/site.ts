@@ -4,7 +4,7 @@ export const site = {
   tagline: "Growth infrastructure for local businesses.",
   description:
     "APX Labs builds AI-powered customer acquisition systems that generate qualified meetings and predictable sales pipeline for local and commercial service businesses.",
-  url: "https://apx-ai.co",
+  url: "https://www.apx-ai.co",
   email: "kunal@apx-ai.co",
   phone: "+1 (917) 718-4299",
   phoneHref: "+19177184299",
